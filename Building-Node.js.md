@@ -1,4 +1,4 @@
-## Building version 0.12
+### Building version 0.12
 
 ```
 git clone https://github.com/joyent/node && cd node
@@ -9,7 +9,7 @@ make -j8
 
 You only need the `--xcode` flag in order to generate an Xcode project.
 
-## Overriding `node` and `node_g` for current Terminal
+### Overriding `node` and `node_g` for current Terminal
 
 ```
 PATH=`pwd`:$PATH
